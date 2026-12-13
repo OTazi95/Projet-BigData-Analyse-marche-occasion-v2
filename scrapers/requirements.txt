@@ -1,8 +1,6 @@
 requests
 beautifulsoup4
-scrapy
 kafka-python
 boto3
 pandas
-langdetect
-fake-useragent
+psycopg2-binary
